@@ -16,12 +16,6 @@ Low-voltage room monitoring, alerting, and remote comfort control using an **ESP
 
 ---
 
-## Preview
-
-| Prototype Build | Dashboard View |
-|---|---|
-| ![Prototype preview](assets/prototype-preview.png) | ![Dashboard preview](assets/dashboard-preview.png) |
-
 > [!NOTE]
 > The **ESP32-S3 CAM** was selected to support camera-based monitoring, but camera reliability was **not fully validated under higher overall system load** in the final prototype. The final demonstrated system focuses on **stable sensing, alerting, dashboard monitoring, and comfort control**.
 
